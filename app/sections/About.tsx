@@ -46,10 +46,10 @@ export default function About() {
           <div className="lg:col-span-2 relative">
             <motion.div {...fadeUp} className="relative">
               <Image
-                width={30}
-                height={30}
-                src="/assets/about-photo.jpg"
-                alt="Alex Chen"
+                width={520}
+                height={80}
+                src="/ja.png"
+                alt="Michał Magryś"
                 className="w-full max-w-[400px] mx-auto lg:mx-0 rounded-xl object-cover aspect-[3/4]"
               />
               {[
